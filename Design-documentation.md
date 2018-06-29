@@ -2,3 +2,4 @@ This wiki page holds the links that present the relevant details of the design o
 
 - [Menu configuration](https://github.com/sonata-nfv/tng-portal/wiki/Menu-sections-configuration)
 - [Routes configuration](https://github.com/sonata-nfv/tng-portal/wiki/Routes-configuration)
+- [Application structure](https://github.com/sonata-nfv/tng-portal/wiki/App-structure)
