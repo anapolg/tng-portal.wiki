@@ -5,4 +5,4 @@ Welcome to the tng-portal wiki!
 This is the home page of the 5GTANGO Portal. The main function of this web application is to provide a method to unify monitoring, user management and interactions with the Service Platform and with the Service Management. We have grouped these pages into the following groups:
 
 - [Design documentation](https://github.com/sonata-nfv/tng-portal/wiki/Design-documentation)
-- Usage documentation
+- [Usage documentation](https://github.com/sonata-nfv/tng-portal/wiki/Usage-documentation)
