@@ -2,6 +2,6 @@ This wiki page holds the links used to present the usage guide of the Portal. Th
 
 - [Dashboard](https://github.com/sonata-nfv/tng-portal/wiki/Dashboard)
 - [User Management](https://github.com/sonata-nfv/tng-portal/wiki/User-management)
-- [V&V](https://github.com/sonata-nfv/tng-portal/wiki/V&V)
+- [Verification and Validation Platform](https://github.com/sonata-nfv/tng-portal/wiki/Verification-and-Validation-Platform)
 - [Service Platform](https://github.com/sonata-nfv/tng-portal/wiki/Service-platform)
 - [Service Management](https://github.com/sonata-nfv/tng-portal/wiki/Service-management)
