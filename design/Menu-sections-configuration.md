@@ -7,6 +7,7 @@ Depending on the deployed modules in the infraestructure, the menu shall display
 ```
 "DASHBOARD",
 "USERS",
+"CONFIGURATION",
 "V&V",
 "SERVICE PLATFORM",
 "SERVICE MANAGEMENT"
