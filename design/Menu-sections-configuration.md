@@ -8,11 +8,11 @@ Depending on the deployed modules in the infraestructure, the menu shall display
 "DASHBOARD",
 "USERS",
 "CONFIGURATION",
-"V&V",
+"VALIDATION",
 "SERVICE PLATFORM",
 "SERVICE MANAGEMENT"
 ```
 
-By default and for now, only `DASHBOARD, SERVICE PLATFORM AND SERVICE MANAGEMENT` are activated. If any of the others shall be displayed, the developer would need to add it to an environment configuration variable described in the README of the project.
+By default and for now, only `DASHBOARD, VALIDATION, SERVICE PLATFORM AND SERVICE MANAGEMENT` are activated. If any of the others shall be displayed, the developer would need to add it to an environment configuration variable described in the README of the project.
 
 To remove any of the ones activated by default, the developer would need to erase the desired item from the same configuration variable.
